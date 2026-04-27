@@ -1,0 +1,13 @@
+<svg width="520" height="320" viewBox="0 0 520 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M105 95V55H390V90" stroke="#F7C56B" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M420 140V180H355" stroke="#F7C56B" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M125 150C165 118 210 116 250 125C285 133 313 139 345 128C373 119 395 100 430 98C450 97 470 100 485 112" stroke="#AEB06D" stroke-width="8" stroke-linecap="round"/>
+  <path d="M192 136C232 120 260 130 285 139C322 153 357 151 386 138C419 123 448 101 505 100" stroke="#FFC0A0" stroke-width="11" stroke-linecap="round"/>
+  <path d="M140 250C158 242 165 224 160 205C178 220 192 235 205 250C220 268 242 275 271 274C298 274 324 261 346 244" stroke="#FFA989" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M446 79L451 67L456 79L468 84L456 89L451 101L446 89L434 84L446 79Z" fill="#F7C56B"/>
+  <circle cx="478" cy="71" r="3" fill="#F7C56B"/>
+  <circle cx="434" cy="95" r="3" fill="#F7C56B"/>
+  <text x="98" y="187" fill="#7D8340" font-family="Georgia, 'Times New Roman', serif" font-size="74">Margem</text>
+  <text x="128" y="266" fill="#FFA989" font-family="'Brush Script MT', 'Segoe Script', cursive" font-size="70">Criativa</text>
+  <text x="132" y="304" fill="#7D8340" font-family="Georgia, 'Times New Roman', serif" font-size="29">Papelaria Personalizada</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg width="640" height="480" viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="480" rx="36" fill="#FFFAF6"/>
+  <rect x="168" y="102" width="210" height="276" rx="22" fill="#FFD9C7"/>
+  <rect x="184" y="120" width="178" height="240" rx="14" fill="#FFFDF9"/>
+  <rect x="206" y="156" width="66" height="66" rx="18" fill="#F8D7DC"/>
+  <path d="M239 179C239 166 229 156 216 156C203 156 193 166 193 179C193 198 216 214 216 214C216 214 239 198 239 179Z" fill="#D9737F"/>
+  <rect x="286" y="164" width="52" height="10" rx="5" fill="#AEB06D"/>
+  <rect x="286" y="188" width="44" height="8" rx="4" fill="#E9DED0"/>
+  <rect x="206" y="244" width="132" height="8" rx="4" fill="#E9DED0"/>
+  <rect x="206" y="262" width="132" height="8" rx="4" fill="#E9DED0"/>
+  <rect x="206" y="280" width="118" height="8" rx="4" fill="#E9DED0"/>
+  <rect x="206" y="298" width="126" height="8" rx="4" fill="#E9DED0"/>
+  <path d="M408 152C437 118 489 131 502 170C510 195 500 222 480 242" stroke="#AEB06D" stroke-width="10" stroke-linecap="round"/>
+  <path d="M436 165C448 147 473 151 480 172C485 188 478 205 462 219" stroke="#FFD9C7" stroke-width="12" stroke-linecap="round"/>
+</svg>
